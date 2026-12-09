@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Research datasets
+data/*.xlsx
+data/*.csv
+data/*.xls
